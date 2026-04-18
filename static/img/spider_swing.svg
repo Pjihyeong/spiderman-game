@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 150">
+  <defs>
+    <radialGradient id="rg_s" cx="38%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FF3535"/>
+      <stop offset="52%" stop-color="#CC1015"/>
+      <stop offset="100%" stop-color="#7A0810"/>
+    </radialGradient>
+    <linearGradient id="bg_s" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4878E8"/>
+      <stop offset="100%" stop-color="#0C2490"/>
+    </linearGradient>
+    <radialGradient id="eg_s" cx="28%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#C8EEFF"/>
+      <stop offset="100%" stop-color="#70AADD"/>
+    </radialGradient>
+    <radialGradient id="boot_s" cx="30%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#FF3535"/>
+      <stop offset="100%" stop-color="#880810"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ── LEGS (blue) ── -->
+  <!-- Left leg: trailing back-left -->
+  <path d="M38,108 Q28,122 22,138" stroke="#0C2490" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M38,108 Q28,122 22,138" stroke="#3060D0" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M22,138 Q16,146 14,150" stroke="#0C2490" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M22,138 Q16,146 14,150" stroke="#3060D0" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Right leg: trailing back-right -->
+  <path d="M62,108 Q72,122 78,138" stroke="#0C2490" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M62,108 Q72,122 78,138" stroke="#3060D0" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M78,138 Q84,146 86,150" stroke="#0C2490" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M78,138 Q84,146 86,150" stroke="#3060D0" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Left boot -->
+  <path d="M6,147 Q10,142 18,143 Q24,144 24,150 Q18,155 8,152 Z" fill="url(#boot_s)" stroke="#0A0A14" stroke-width="1.2"/>
+  <!-- Right boot -->
+  <path d="M94,147 Q90,142 82,143 Q76,144 76,150 Q82,155 92,152 Z" fill="url(#boot_s)" stroke="#0A0A14" stroke-width="1.2"/>
+
+  <!-- ── TORSO ── -->
+  <path d="M28,60 Q16,80 18,108 Q32,118 50,118 Q68,118 82,108 Q84,82 74,62 Q64,54 50,52 Q36,54 28,60Z" fill="url(#rg_s)" stroke="#0A0A14" stroke-width="1.5"/>
+  <!-- Blue side panels -->
+  <path d="M28,60 Q16,80 18,108 Q28,114 40,114 Q28,98 28,74Z" fill="#1C48CC" opacity="0.88"/>
+  <path d="M74,62 Q84,82 82,108 Q72,114 60,114 Q72,98 72,74Z" fill="#1C48CC" opacity="0.88"/>
+  <!-- Web lines on torso -->
+  <g stroke="rgba(0,0,0,0.17)" stroke-width="0.75" fill="none">
+    <line x1="50" y1="52" x2="20" y2="76"/>
+    <line x1="50" y1="52" x2="22" y2="94"/>
+    <line x1="50" y1="52" x2="36" y2="114"/>
+    <line x1="50" y1="52" x2="50" y2="118"/>
+    <line x1="50" y1="52" x2="64" y2="114"/>
+    <line x1="50" y1="52" x2="78" y2="94"/>
+    <line x1="50" y1="52" x2="80" y2="76"/>
+    <path d="M30,70 Q50,64 70,70" stroke-width="0.7"/>
+    <path d="M21,88 Q50,80 79,88" stroke-width="0.7"/>
+    <path d="M19,104 Q50,96 81,104" stroke-width="0.7"/>
+  </g>
+  <!-- Spider emblem -->
+  <ellipse cx="50" cy="90" rx="5" ry="7.5" fill="#0A0A14"/>
+  <ellipse cx="50" cy="80" rx="3.8" ry="4.8" fill="#0A0A14"/>
+  <line x1="50" y1="85" x2="34" y2="79" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="50" y1="90" x2="32" y2="90" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="50" y1="95" x2="34" y2="101" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="50" y1="85" x2="66" y2="79" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="50" y1="90" x2="68" y2="90" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="50" y1="95" x2="66" y2="101" stroke="#0A0A14" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- ── LEFT ARM (relaxed, hanging down-left) ── -->
+  <path d="M28,65 Q14,78 8,94" stroke="#880810" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M28,65 Q14,78 8,94" stroke="#FF2828" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M8,94 Q4,108 6,120" stroke="#880810" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M8,94 Q4,108 6,120" stroke="#FF2828" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+  <!-- Left web shooter -->
+  <circle cx="6" cy="120" r="6.5" fill="#8AAABB" stroke="#0A0A14" stroke-width="1.1"/>
+  <circle cx="6" cy="120" r="3" fill="#D0EEF8"/>
+
+  <!-- ── RIGHT ARM (shooting web — raised UP) ── -->
+  <path d="M72,62 Q84,46 92,30" stroke="#880810" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M72,62 Q84,46 92,30" stroke="#FF2828" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M92,30 Q98,18 96,6" stroke="#880810" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M92,30 Q98,18 96,6" stroke="#FF2828" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+  <!-- Right web shooter -->
+  <circle cx="96" cy="6" r="6.5" fill="#8AAABB" stroke="#0A0A14" stroke-width="1.1"/>
+  <circle cx="96" cy="6" r="3" fill="#D0EEF8"/>
+
+  <!-- ── NECK ── -->
+  <path d="M44,50 Q44,44 50,43 Q56,44 56,50 L56,60 Q56,62 50,62 Q44,62 44,60Z" fill="#CC1015" stroke="#0A0A14" stroke-width="1"/>
+
+  <!-- ── HEAD ── -->
+  <path d="M50,4 C30,4 18,18 18,34 C18,52 30,58 50,60 C70,58 82,52 82,34 C82,18 70,4 50,4Z" fill="url(#rg_s)" stroke="#0A0A14" stroke-width="1.5"/>
+  <!-- Head web pattern -->
+  <g stroke="rgba(0,0,0,0.2)" stroke-width="0.7" fill="none">
+    <line x1="50" y1="4" x2="18" y2="24"/>
+    <line x1="50" y1="4" x2="20" y2="42"/>
+    <line x1="50" y1="4" x2="34" y2="58"/>
+    <line x1="50" y1="4" x2="50" y2="60"/>
+    <line x1="50" y1="4" x2="66" y2="58"/>
+    <line x1="50" y1="4" x2="80" y2="42"/>
+    <line x1="50" y1="4" x2="82" y2="24"/>
+    <path d="M26,18 Q50,13 74,18"/>
+    <path d="M20,32 Q50,26 80,32"/>
+    <path d="M19,46 Q50,40 81,46"/>
+  </g>
+  <!-- Center divider -->
+  <line x1="50" y1="10" x2="50" y2="50" stroke="rgba(0,0,0,0.3)" stroke-width="1.1"/>
+
+  <!-- LEFT EYE -->
+  <path d="M48,14 C42,10 26,16 24,28 C22,38 30,46 44,44 C51,43 50,36 50,28 C50,20 50,16 48,14Z" fill="url(#eg_s)" stroke="#0A0A14" stroke-width="1.2"/>
+  <path d="M45,16 C40,13 28,19 27,29 C25,37 31,43 43,42 C49,41 49,36 49,28 C49,22 48,18 45,16Z" fill="#D8F2FF" opacity="0.55"/>
+  <ellipse cx="37" cy="22" rx="5.5" ry="3.5" fill="white" opacity="0.75"/>
+
+  <!-- RIGHT EYE -->
+  <path d="M52,14 C58,10 74,16 76,28 C78,38 70,46 56,44 C49,43 50,36 50,28 C50,20 50,16 52,14Z" fill="url(#eg_s)" stroke="#0A0A14" stroke-width="1.2"/>
+  <path d="M55,16 C60,13 72,19 73,29 C75,37 69,43 57,42 C51,41 51,36 51,28 C51,22 52,18 55,16Z" fill="#D8F2FF" opacity="0.55"/>
+  <ellipse cx="63" cy="22" rx="5.5" ry="3.5" fill="white" opacity="0.75"/>
+</svg>

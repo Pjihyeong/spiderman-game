@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Spider-Man: Web Swing</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <!-- 파비콘 없이도 경고 없게 처리 -->
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <div id="gameWrapper">
+    <!-- 메인 게임 캔버스 (800×520) -->
+    <canvas id="gameCanvas" width="800" height="520"></canvas>
+
+    <!-- HUD: 캔버스 위에 올라가는 HTML UI 레이어 -->
+    <div id="ui">
+
+      <!-- 현재 점수 (거리 미터) - 화면 상단 중앙 -->
+      <div id="scoreDisplay">
+        <div id="scoreValue">0m</div>
+        <div id="scoreLabel">distance</div>
+      </div>
+
+      <!-- 최고 기록 - 우상단 -->
+      <div id="highScoreDisplay">
+        <div id="highScoreValue">0m</div>
+        <div id="highScoreLabel">best</div>
+      </div>
+
+      <!-- 연속 스윙 콤보 표시 - 좌상단, 콤보 2회 이상 시 표시 -->
+      <div id="comboDisplay">
+        <div id="comboValue">x0</div>
+        <div id="comboLabel">combo</div>
+      </div>
+
+      <!-- 하단 스페이스바 힌트 (플레이 중 표시) -->
+      <div id="webIndicator">
+        <div id="spacebarHint">
+          <span class="key-box">SPACE</span>
+          <span>웹 슈팅 / 스윙</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="/static/js/game.js"></script>
+</body>
+</html>
